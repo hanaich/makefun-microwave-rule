@@ -4,14 +4,18 @@
 Writes one short, ultra-polite, hilarious rule for the shared office
 microwave to /output/entry.txt (UTF-8, 1-160 characters, per the gate).
 Deterministic: the same bytes on every run.
+
+Push v2: the v1 abandoned-curry line ranked 690/1498, so this swaps to
+the splatter grievance with a fresher twist -- an uncovered soup, a
+ceiling that has sampled everyone's lunch, and a punch ending on
+"opinions" instead of the crowded beeping-lunch angle.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "Most esteemed colleague, your curry has beeped three times in the "
-    "microwave and started a new life; kindly retrieve it before it "
-    "qualifies for its own desk."
+    "Most esteemed colleague, kindly cover your soup before microwaving "
+    "it; the ceiling has sampled so many lunches it now has opinions."
 )
 
 
